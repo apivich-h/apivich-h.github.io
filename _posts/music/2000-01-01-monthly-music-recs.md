@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Monthly Music Recommendations
-last_updated: 2026-09-25
+last_updated: 2026-12-21
 category: music
 ---
 
@@ -20,6 +20,39 @@ Hi. Welcome to the page Monthly Music Recommendations (MMR), where I recommend a
 ---
 
 <a id="year-2026"></a>
+
+## December 2026 - _Sleep Alone_ by Two Door Cinema Club
+
+A real throwback for the lads here as I get a real hit of nostalgia listening to the FIFA 13 soundtrack.
+
+Other shoutouts:
+
+- _Inventing_ by Matilda Mann. After many, many re-listens, I do think this album is one of the highlights of my year. It's probably just now well-written and optimistic the album is. Anyway, I am including it in my AoTY writeup so check that one out. I also featured her song already this year so there's also that.
+
+- _Visions of a Life_ by Wolf Alice. Still shaking at the fact that I got to hear that song live this year.
+
+---
+
+## November 2026 - _iPod Touch_ by Ninajirachi
+
+I am aware of this song (and album) for a while now but the album finally hit me. Not even a regular litener of EDM yet this album hits differently. Lyrically (and I can't believe I'm saying this about an EDM track) is quite a relatable one about the youth days of bing exposed to music for the first time. I don't know what else to say really, it's a very solid song.
+
+Other shoutouts:
+
+- _How To Save A Life_ by The Fray. Absolute classic, not much else to say about that.
+
+- _All American_ by Isabel Dumaa.
+
+- _Nothing Really Changes_ by Katie Gregson-MacLeod.
+
+- _Nicole Kidman_ by Adéla. I am brought into the hype now.
+
+- _expectations_ by Olivia Rodrigo with Chappell Roan. Two pop icons just popping off as usual.
+
+-  _Here You Come, There You Go_ by Gracie Abrams. She's somewhat my guilty pleasure artist (if that makes sense), and while I don't think all of her stuff is good or clicks with me, I do think this song is quite good.
+- _Killing the Mood_ by Holly Humberstone. She really is going all out during this album cycle. This song is so fun, and honestly just made her claim for my AoTY stronger.
+
+---
 
 ## October 2026 - _Teardrop_ by Massive Attack
 
@@ -41,7 +74,7 @@ I'm always pleased when I find a (relatively) smaller artist with a banger album
 
 Other shoutouts:
 
-- _iPod Touch_ by Ninajirachi. Not my usual type of music, but the album is incredible. It builds, it bops really hard, and then it _just kept going_. Non-stop bopping album for me.
+- ~~_iPod Touch_ by Ninajirachi. Not my usual type of music, but the album is incredible. It builds, it bops really hard, and then it _just kept going_. Non-stop bopping album for me.~~
 
 - _Back in Love_ by Suki Waterhouse.
 
